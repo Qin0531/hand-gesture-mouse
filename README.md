@@ -15,7 +15,7 @@
 ## 安装
 
 1. 下载或克隆本仓库，解压到普通文件夹（不要直接在压缩包中运行）。
-2. 双击 **`setup.bat`**：它会创建 `venv`，安装 [requirements.txt](requirements.txt) 里的固定版本依赖，并检查/下载手部模型。首次可能需要几分钟。
+2. 双击 **`setup.bat`**：它会创建 `venv`，安装 [requirements.txt](requirements.txt) 里的固定版本依赖，并检查/下载手部模型。首次安装会优先使用清华镜像，失败时自动回退官方 PyPI，速度取决于网络；通常需要几分钟。
 3. 双击 **`start.bat`** 启动；以后无需重复安装。需要排查捏合阈值时，可运行 `diagnose_pinch.bat`。
 
 > 本项目不包含虚拟环境、日志或缓存，它们都在本机生成并被 `.gitignore` 排除。若提示找不到虚拟环境或依赖缺失，请先运行 `setup.bat`。
