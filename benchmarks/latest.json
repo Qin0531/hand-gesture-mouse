@@ -1,0 +1,54 @@
+{
+  "mirror": {
+    "mean_ms": 0.066,
+    "median_ms": 0.062,
+    "p95_ms": 0.096,
+    "max_ms": 0.119
+  },
+  "detect": {
+    "mean_ms": 8.762,
+    "median_ms": 8.635,
+    "p95_ms": 9.932,
+    "max_ms": 11.611
+  },
+  "features": {
+    "mean_ms": 0.026,
+    "median_ms": 0.025,
+    "p95_ms": 0.035,
+    "max_ms": 0.048
+  },
+  "gesture": {
+    "mean_ms": 0.009,
+    "median_ms": 0.009,
+    "p95_ms": 0.011,
+    "max_ms": 0.029
+  },
+  "smooth_pointer": {
+    "mean_ms": 0.008,
+    "median_ms": 0.008,
+    "p95_ms": 0.012,
+    "max_ms": 0.014
+  },
+  "preview": {
+    "mean_ms": 0.716,
+    "median_ms": 0.669,
+    "p95_ms": 0.987,
+    "max_ms": 2.751
+  },
+  "total": {
+    "mean_ms": 9.591,
+    "median_ms": 9.432,
+    "p95_ms": 10.785,
+    "max_ms": 12.338,
+    "median_fps": 106.0
+  },
+  "meta": {
+    "iterations": 180,
+    "warmup": 20,
+    "resolution": [
+      640,
+      480
+    ],
+    "note": "Headless compute only; excludes webcam read, cv2.imshow, and Windows message loop."
+  }
+}
