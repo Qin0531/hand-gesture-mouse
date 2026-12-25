@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.pytest-of-*/
+pytest-of-*/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local environments
+venv/
+.venv/
+env/
+
+# Runtime output and logs
+logs/
+*.log
+
+# Model download leftovers
+*.part*
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
